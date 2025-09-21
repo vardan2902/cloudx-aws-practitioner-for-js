@@ -33,7 +33,7 @@ export default function Header() {
             underline="none"
             to="/"
           >
-            My Store!
+            Vardan's Store!
           </Link>
         </Typography>
 
